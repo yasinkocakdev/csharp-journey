@@ -104,3 +104,7 @@ dotnet run --project CanteenOrderSystem
 
 > These are learning projects, written to practise concepts rather than to ship.
 > Feedback and suggestions are welcome.
+
+## Status
+
+Taking a short break after Stage 0, Day 4. Back soon.
