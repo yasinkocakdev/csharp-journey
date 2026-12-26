@@ -1,6 +1,8 @@
-\---
+# Mini Game & Utility Center
 
-## 📦 The Eight Modules
+Eight small programs behind one menu.
+
+## The Eight Modules
 
 |#|Module|What it does|
 |:-:|-|-|
@@ -13,13 +15,13 @@
 |7|📝 Save Note|Writes user input to a real text file|
 |8|📚 Stack Demo|Push, Pop and Peek, shown step by step|
 
-## ✨ What It Does
+## What It Does
 
 A single `switch-case` menu routes to one of eight methods and returns to the menu when each
 one finishes. Two modules go beyond the console: **Save Note** writes to disk, and
 **Stack Demo** shows a real .NET data structure being used rather than described.
 
-## 🧠 Concepts Practised
+## Concepts Practised
 
 |Concept|Where it appears|
 |-|-|
@@ -31,36 +33,21 @@ one finishes. Two modules go beyond the console: **Save Note** writes to disk, a
 |File operations|Save Note module|
 |`while` / `for`|Menu loop and iteration|
 
-## 🗺️ Possible Improvements
+## Possible Improvements
 
-* \[ ] Quiz categories and more questions
-* \[ ] Read the playlist from a file instead of an array
-* \[ ] A Queue demo next to the Stack one
-* \[ ] Carry a score across modules
+- [ ] Quiz categories and more questions
+- [ ] Read the playlist from a file instead of an array
+- [ ] A Queue demo next to the Stack one
+- [ ] Carry a score across modules
 
-## 🚀 Running It
+## Running It
 
-**Visual Studio** — open `MiniGameAndUtility Center.sln` and press `F5`.
-
-**.NET CLI** — from the repository root:
+From the repository root:
 
 ```bash
-cd "MiniGameAndUtility Center"
-dotnet run --project "MiniGameAndUtility Center"
+dotnet run --project "MiniGameAndUtility Center/MiniGameAndUtility Center"
 ```
 
-## 📁 Files
+Needs the [.NET 10 SDK](https://dotnet.microsoft.com/download). In Visual Studio or Rider, open `MiniGameAndUtility Center.sln`.
 
-```
-MiniGameAndUtility Center/
-├── README.md
-├── MiniGameAndUtility Center.sln
-└── MiniGameAndUtility Center/
-    ├── MiniGameAndUtility Center.csproj
-    └── Program.cs
-```
-
-\---
-
-
-
+[Back to all projects](../README.md)

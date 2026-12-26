@@ -1,110 +1,43 @@
-<h1 align="center">📚 C# Learning Journey</h1>
+<img src="docs/cover.png" alt="csharp-journey: a cinema seat map where the reserved seats spell C#, next to a console menu of five projects" width="100%">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&amp;logo=c-sharp&amp;logoColor=white" alt="C#">
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt=".NET">
-  <img src="https://img.shields.io/badge/Visual%20Studio%202022-5C2D91?style=for-the-badge&amp;logo=visualstudio&amp;logoColor=white" alt="Visual Studio 2022">
-  <img src="https://img.shields.io/badge/Projects-5-2EA043?style=for-the-badge" alt="5 projects">
-</p>
+# csharp-journey
 
-<p align="center">
-  Five C# console applications, built one after another while learning the language —<br>
-  each one adding a topic the previous project did not cover.
-</p>
+[![CI](https://github.com/yasinkocakdev/csharp-journey/actions/workflows/ci.yml/badge.svg)](https://github.com/yasinkocakdev/csharp-journey/actions/workflows/ci.yml)
 
----
+Five C# console apps, written one after another while learning the language. Each one adds something the one before it didn't have.
 
-## 📖 About This Repository
+This is a learning repository, not a product. I write the C# here myself.
 
-This is a **learning repository**, not a product. Each folder is a complete, runnable
-Visual Studio console application written while working through C# fundamentals.
+## The projects
 
-They are ordered by difficulty. The first project uses only variables, conditionals and a
-loop. The last one pulls together methods, a data structure and file I/O. The fourth is
-where object-oriented programming starts.
+| # | Project | What it does | What was new |
+|:---:|---|---|---|
+| 1 | [Canteen Order System](CanteenOrderSystem) | Take an order, apply a tiered discount, print the bill | Variables, `if`/`else`, `switch`, `while` |
+| 2 | [Lucky Number Game](LuckyNumberGame) | Guess a number in 7 tries, with hints and a score | Arrays, `Random`, `do-while`, `decimal` |
+| 3 | [Cinema Ticket Booking](CinemaTicketBookingSystem) | Draw a seat map, reserve seats, apply a group discount | 2D arrays, nested loops, `DateTime` |
+| 4 | [Game Character Management](GameCharacterManagementSystem) | Create a Warrior and a Mage, attack, defend, compare power | **Classes**, constructors, properties, inheritance |
+| 5 | [Mini Game & Utility Center](MiniGameAndUtility%20Center) | Eight small programs behind one menu | Methods, `Stack`, reading and writing files |
 
-Every project folder has **its own README** explaining what it does and which concepts it
-practises — open a folder to read it.
+## Run one
 
-## 🗂️ The Projects
-
-| # | Project | What it does | New topics it introduced |
-|:---:|:---|:---|:---|
-| 1 | [🍽️ **Canteen Order System**](./CanteenOrderSystem) | Take an order, calculate the total, apply a tiered discount, print the bill | Variables, `if`/`else`, `switch-case`, `while` |
-| 2 | [🎯 **Lucky Number Game**](./LuckyNumberGame) | Guess a number in 7 tries with higher/lower hints, scoring and replay | Arrays, `Random`, `do-while`, `char`, `float`, `decimal` |
-| 3 | [🎬 **Cinema Ticket Booking**](./CinemaTicketBookingSystem) | Draw a seat map, reserve seats, apply a group discount | Multidimensional arrays, nested loops, `Math`, `DateTime`, `bool` |
-| 4 | [⚔️ **Game Character Management**](./GameCharacterManagementSystem) | Create Warriors and Mages, attack, defend, calculate power | **OOP** — classes, constructors, properties, inheritance, overloading |
-| 5 | [🎮 **Mini Game & Utility Center**](./MiniGameAndUtility%20Center) | Eight mini programs behind one menu | Methods, `Stack`, file read/write |
-
-## 📁 Repository Structure
-
-Each project keeps its original Visual Studio layout — a `.sln` solution file next to a
-folder holding the `.csproj` and the source:
-
-```
-csharp-journey/
-│
-├── CanteenOrderSystem/
-│   ├── README.md
-│   ├── CanteenOrderSystem.sln
-│   └── CanteenOrderSystem/
-│       ├── CanteenOrderSystem.csproj
-│       └── Program.cs
-│
-├── LuckyNumberGame/
-├── CinemaTicketBookingSystem/
-├── GameCharacterManagementSystem/
-├── MiniGameAndUtility Center/
-│
-├── .gitignore
-└── README.md
-```
-
-## 🚀 Running a Project
-
-**With Visual Studio** — open the project's `.sln` file and press `F5`.
-
-**With the .NET CLI:**
+Needs the [.NET 10 SDK](https://dotnet.microsoft.com/download). Works on Windows, macOS and Linux.
 
 ```bash
 git clone https://github.com/yasinkocakdev/csharp-journey.git
-cd csharp-journey/CanteenOrderSystem
-dotnet run --project CanteenOrderSystem
+cd csharp-journey
+dotnet run --project GameCharacterManagementSystem/GameCharacterManagementSystem
 ```
 
-> Requires the [.NET SDK](https://dotnet.microsoft.com/download).
-> Swap the folder name to run any of the other four.
+## Where I am
 
-## 🧭 Learning Path
+| Stage | Topics | |
+|---|---|:---:|
+| Fundamentals | Variables, conditions, loops, arrays, methods | done |
+| First objects | Classes, constructors, properties, inheritance | done |
+| Data and files | `Stack`, reading and writing files | done |
+| Going deeper | Abstract classes, interfaces, polymorphism | now |
+| Backend | ASP.NET Core, Web API, databases | next |
 
-| Stage | Topics | Where it was practised | Status |
-|:---|:---|:---|:---:|
-| **1. Fundamentals** | Variables, operators, `if`/`else`, `switch-case` | Canteen | ✅ |
-| **2. Loops** | `for`, `while`, `do-while`, nested loops | Canteen, Lucky Number, Cinema | ✅ |
-| **3. Arrays** | One-dimensional and multidimensional | Lucky Number, Cinema | ✅ |
-| **4. Built-in classes** | `Random`, `Math`, `DateTime` | Lucky Number, Cinema | ✅ |
-| **5. Methods** | Parameters, return values, `out`, overloading | Game Character, Mini Center | ✅ |
-| **6. OOP** | Classes, constructors, properties, inheritance | Game Character | ✅ |
-| **7. Data structures & files** | `Stack`, reading and writing files | Mini Center | ✅ |
-| **8. Advanced OOP** | Interfaces, abstract classes, polymorphism | — | 🔜 |
-| **9. Backend** | ASP.NET Core, Web API, databases | — | 🔜 |
+[`asama-0`](asama-0) holds the daily exercises: a bank account written twice (the second time from memory) and the next task, a shape hierarchy, waiting to be written.
 
-## 🛠️ Built With
-
-| Tool | Purpose |
-|:---|:---|
-| **C#** | Language |
-| **.NET** | Runtime and SDK |
-| **Visual Studio 2022** | IDE |
-| **Git & GitHub** | Version control |
-
-## 👤 Author
-
-**Yasin Koçak** — [@yasinkocakdev](https://github.com/yasinkocakdev)
-
-> These are learning projects, written to practise concepts rather than to ship.
-> Feedback and suggestions are welcome.
-
-## Status
-
-Taking a short break after Stage 0, Day 4. Back soon.
+I'm on a short break for exams. Back in January.

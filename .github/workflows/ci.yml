@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 10.0.x
+      - run: dotnet build "CanteenOrderSystem/CanteenOrderSystem.sln"
+      - run: dotnet build "LuckyNumberGame/LuckyNumberGame.sln"
+      - run: dotnet build "CinemaTicketBookingSystem/CinemaTicketBookingSystem.sln"
+      - run: dotnet build "GameCharacterManagementSystem/GameCharacterManagementSystem.sln"
+      - run: dotnet build "MiniGameAndUtility Center/MiniGameAndUtility Center.sln"
