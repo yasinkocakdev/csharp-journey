@@ -1,6 +1,8 @@
-\---
+# Lucky Number Game
 
-## 🎮 How It Plays
+Guess a number between 1 and 100 in 7 tries, with higher/lower hints.
+
+## How It Plays
 
 |Step|What happens|
 |:-:|-|
@@ -11,12 +13,12 @@
 |5|Winning within 7 tries earns a score and a prize|
 |6|The player can start a new round without restarting the program|
 
-## ✨ What It Does
+## What It Does
 
 Beyond the basic guessing loop, the game keeps a **history array** of every guess, detects
 repeats, and calculates a score that depends on how few attempts were needed.
 
-## 🧠 Concepts Practised
+## Concepts Practised
 
 |Concept|Where it appears|
 |-|-|
@@ -28,35 +30,20 @@ repeats, and calculates a score that depends on how few attempts were needed.
 |`float`, `decimal`|Score and prize calculation|
 |`if` / `else`|Higher / lower comparison|
 
-## 🗺️ Possible Improvements
+## Possible Improvements
 
-* \[ ] Difficulty levels that change the range and attempt count
-* \[ ] A high-score table that survives between runs
-* \[ ] Coloured console feedback for hot and cold guesses
+- [ ] Difficulty levels that change the range and attempt count
+- [ ] A high-score table that survives between runs
+- [ ] Coloured console feedback for hot and cold guesses
 
-## 🚀 Running It
+## Running It
 
-**Visual Studio** — open `LuckyNumberGame.sln` and press `F5`.
-
-**.NET CLI** — from the repository root:
+From the repository root:
 
 ```bash
-cd "LuckyNumberGame"
-dotnet run --project "LuckyNumberGame"
+dotnet run --project "LuckyNumberGame/LuckyNumberGame"
 ```
 
-## 📁 Files
+Needs the [.NET 10 SDK](https://dotnet.microsoft.com/download). In Visual Studio or Rider, open `LuckyNumberGame.sln`.
 
-```
-LuckyNumberGame/
-├── README.md
-├── LuckyNumberGame.sln
-└── LuckyNumberGame/
-    ├── LuckyNumberGame.csproj
-    └── Program.cs
-```
-
-\---
-
-
-
+[Back to all projects](../README.md)

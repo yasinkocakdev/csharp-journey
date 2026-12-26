@@ -1,12 +1,14 @@
-\---
+# Canteen Order System
 
-## ✨ What It Does
+Take an order, total it, apply a tiered discount and print the bill.
+
+## What It Does
 
 The program greets the user by name, shows a product menu, and keeps accepting items until
 the user is done. It then totals the order, works out which discount band applies, and
 prints a final bill with the item count.
 
-## 💸 Discount Bands
+## Discount Bands
 
 |Order total|Discount|Final amount|
 |-|:-:|-|
@@ -14,7 +16,7 @@ prints a final bill with the item count.
 |250 – 500 TL|**5%**|95% of total|
 |Over 500 TL|**10%**|90% of total|
 
-## 🧠 Concepts Practised
+## Concepts Practised
 
 |Concept|Where it appears|
 |-|-|
@@ -25,32 +27,21 @@ prints a final bill with the item count.
 |`while` loop|Keeping the order open for more items|
 |`Console` I/O|Reading input, printing the bill|
 
-## 🗺️ Possible Improvements
+## Possible Improvements
 
-* \[ ] Reject invalid product codes instead of accepting them
-* \[ ] Remove an item from a running order
-* \[ ] Write the receipt to a text file
-* \[ ] Load the product list from a file rather than hard-coding it
+- [ ] Reject invalid product codes instead of accepting them
+- [ ] Remove an item from a running order
+- [ ] Write the receipt to a text file
+- [ ] Load the product list from a file rather than hard-coding it
 
-## 🚀 Running It
+## Running It
 
-**Visual Studio** — open `CanteenOrderSystem.sln` and press `F5`.
-
-**.NET CLI** — from the repository root:
+From the repository root:
 
 ```bash
-cd "CanteenOrderSystem"
-dotnet run --project "CanteenOrderSystem"
+dotnet run --project "CanteenOrderSystem/CanteenOrderSystem"
 ```
 
-## 📁 Files
+Needs the [.NET 10 SDK](https://dotnet.microsoft.com/download). In Visual Studio or Rider, open `CanteenOrderSystem.sln`.
 
-```
-CanteenOrderSystem/
-├── README.md
-├── CanteenOrderSystem.sln
-└── CanteenOrderSystem/
-    ├── CanteenOrderSystem.csproj
-    └── Program.cs
-```
-
+[Back to all projects](../README.md)

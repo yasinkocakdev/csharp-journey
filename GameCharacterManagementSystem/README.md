@@ -1,8 +1,10 @@
-\---
+# Game Character Management
 
-## 🧬 The Two Classes
+Create a Warrior and a Mage, attack, defend and compare their power.
 
-### 🛡️ Warrior
+## The Two Classes
+
+### Warrior
 
 |Member|Purpose|
 |-|-|
@@ -11,7 +13,7 @@
 |`Defend()`|Damage reduction|
 |`CalculatePower()`|Derived from armor and level|
 
-### 🔮 Mage
+### Mage
 
 |Member|Purpose|
 |-|-|
@@ -19,55 +21,40 @@
 |`CastSpell()`|Consumes mana|
 |`CalculatePower()`|Derived from mana and level|
 
-## ✨ What It Does
+## What It Does
 
 Characters are created through **constructors**, their stats are exposed through
 **properties** with `get` / `set`, and shared behaviour lives in a base class the two types
 **inherit** from. `Attack()` exists in more than one form — the same name, different
 parameters — which is **method overloading**.
 
-## 🧠 OOP Concepts Practised
+## OOP Concepts Practised
 
 |Concept|Where it appears|
 |-|-|
-|Classes \& objects|`Warrior`, `Mage`|
+|Classes & objects|`Warrior`, `Mage`|
 |Constructors|Creating a character with starting stats|
 |Properties (`get` / `set`)|Health, Level, Armor, Mana|
-|Methods \& parameters|Attack, Defend, CastSpell|
+|Methods & parameters|Attack, Defend, CastSpell|
 |Return values|Power calculation|
 |Method overloading|Several `Attack()` signatures|
 |Inheritance|Shared character behaviour in a base class|
 
-## 🗺️ Possible Improvements
+## Possible Improvements
 
-* \[ ] An `Archer` class to prove the base class generalises
-* \[ ] A turn-based battle between two characters
-* \[ ] An interface for shared abilities
-* \[ ] Experience points and levelling up
+- [ ] An `Archer` class to prove the base class generalises
+- [ ] A turn-based battle between two characters
+- [ ] An interface for shared abilities
+- [ ] Experience points and levelling up
 
-## 🚀 Running It
+## Running It
 
-**Visual Studio** — open `GameCharacterManagementSystem.sln` and press `F5`.
-
-**.NET CLI** — from the repository root:
+From the repository root:
 
 ```bash
-cd "GameCharacterManagementSystem"
-dotnet run --project "GameCharacterManagementSystem"
+dotnet run --project "GameCharacterManagementSystem/GameCharacterManagementSystem"
 ```
 
-## 📁 Files
+Needs the [.NET 10 SDK](https://dotnet.microsoft.com/download). In Visual Studio or Rider, open `GameCharacterManagementSystem.sln`.
 
-```
-GameCharacterManagementSystem/
-├── README.md
-├── GameCharacterManagementSystem.sln
-└── GameCharacterManagementSystem/
-    ├── GameCharacterManagementSystem.csproj
-    └── Program.cs
-```
-
-\---
-
-
-
+[Back to all projects](../README.md)
